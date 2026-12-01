@@ -7,7 +7,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'ruby/setup-ruby@v1.335.0'
         - 'rubygems/release-gem@v1.5.0'
-        - 'step-security/harden-runner@v2.22.2'
+        - 'step-security/harden-runner@v2.23.0'
     '.github/workflows/test.yml':
         - 'act10ns/slack@v2.2.0'
     '.github/workflows/test_main.yml':
@@ -44,8 +44,8 @@ dependencies:
         repo_id: 731435765
         uses:
             - 'rubygems/configure-rubygems-credentials@c6ca7f4bac0e29c9bde8eeae0a0a986b27efa05f'
-    'step-security/harden-runner@v2.22.2':
-        ref: 'v2.22.2'
-        commit: 'sha1-dc2769abcc0fcfbadfc1df54081c1608579ef6b2'
+    'step-security/harden-runner@v2.23.0':
+        ref: 'v2.23.0'
+        commit: 'sha1-aebdcf6156ab6691adf63218240e476564a1ed4c'
         owner_id: 88700172
         repo_id: 422287306
