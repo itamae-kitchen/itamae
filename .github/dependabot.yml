@@ -8,3 +8,5 @@ updates:
       interval: monthly
     cooldown:
       default-days: 7
+      exclude:
+        - ruby/setup-ruby
